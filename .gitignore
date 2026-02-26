@@ -21,3 +21,14 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Ignore all src files except App.js and components folder
+/src/*
+!/src/App.js
+!/src/components/
+
+# Ignore other unnecessary files
+package.json
+package-lock.json
+public/
+README.md
